@@ -6,7 +6,7 @@ linemode = "mtime"
 sort_by = "mtime"
 sort_sensitive = false
 sort_reverse = true
-sort_dir_first = true
+sort_dir_first = false 
 
 # DOSYA AÇICILARI
 [opener]
